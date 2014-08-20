@@ -9,7 +9,7 @@ Welcome to the thingsTolearn wiki!
 
 # Architecture
 * Microservices 
-* Lambada architecture
+* Lambda architecture
 
 # Design
 * DevOps - Docker Cloudfoundry/BOSH, Vagrant
