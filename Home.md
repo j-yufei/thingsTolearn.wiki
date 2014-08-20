@@ -1,15 +1,15 @@
 Welcome to the thingsTolearn wiki!
 
-Coding
+# Coding
 * Groovy
 * Java 8
 * Functional programming
 * Reactive programming
 * The Twelve Factors
 
-Architecture
+# Architecture
 * Microservices 
 * Lambada architecture
 
-Design
+# Design
 * DevOps - Docker Cloudfoundry/BOSH, Vagrant
