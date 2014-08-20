@@ -5,7 +5,7 @@ Welcome to the thingsTolearn wiki!
 * Java 8
 * Functional programming
 * Reactive programming
-* The Twelve Factors
+* [The Twelve Factors](http://12factor.net)
 
 # Architecture
 * Microservices 
