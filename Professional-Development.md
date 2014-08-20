@@ -1,6 +1,6 @@
 Welcome to the thingsTolearn wiki!
 
-# Coding
+# Development
 * Groovy
 * Java 8
 * Functional programming
