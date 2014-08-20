@@ -11,5 +11,7 @@ Welcome to the thingsTolearn wiki!
 * Microservices 
 * Lambda architecture
 
-# Design
+# Tools
 * DevOps - Docker Cloudfoundry/BOSH, Vagrant
+* Apache Mesos
+* Spring IO
