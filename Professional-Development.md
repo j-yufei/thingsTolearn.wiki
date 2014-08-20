@@ -4,7 +4,7 @@ Welcome to the thingsTolearn wiki!
 * Groovy
 * Java 8
 * Functional programming
-* Reactive programming
+* Reactive programming - [manifesto](http://www.reactivemanifesto.org/)
 * [The Twelve Factors](http://12factor.net)
 
 # Architecture
