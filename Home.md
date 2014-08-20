@@ -4,6 +4,6 @@ Welcome to the thingsTolearn wiki!
 * Microservices 
 * Lambada architecture
 * Java 8
-* DevOps - Docker, Cloudfoundry/BOSH, Vagrant
+* DevOps - Docker Cloudfoundry/BOSH, Vagrant
 * Functional programming
 * Reactive programming
