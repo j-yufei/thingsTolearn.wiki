@@ -4,3 +4,6 @@
 [github types of types](https://github.com/ktoso/scala-types-of-types)
 
 [spark 2.11 conversion](https://github.com/objektwerks/spark)
+
+#AWS EMR
+http://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-hadoop-task-config.html
