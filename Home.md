@@ -10,7 +10,7 @@ http://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-hadoop-task-config.html
 
 Fitness Links:
 https://tdeecalculator.net/result.php?s=imperial&g=male&age=45&lbs=148&in=67&act=1.2&f=1
-* cutting Daily intake 1,053 calories
+* cutting Daily intake  1,318 calories
 * Lower Carb - Fat Loss (40/40/20)
 * 132g  protein
 * 59g fats
