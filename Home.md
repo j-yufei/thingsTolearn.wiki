@@ -8,7 +8,8 @@
 #AWS EMR
 http://docs.aws.amazon.com/emr/latest/ReleaseGuide/emr-hadoop-task-config.html
 
-Fitness Links:
+# Fitness Links:
+***
 https://tdeecalculator.net/result.php?s=imperial&g=male&age=45&lbs=148&in=67&act=1.2&f=1
 * cutting Daily intake  1,318 calories
 * Lower Carb - Fat Loss (40/40/20)
